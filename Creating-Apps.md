@@ -33,7 +33,8 @@ All apps within RobloxOS that use the UniversalRoxArch **needs** to follow a sim
 
 > [!WARNING] 
 > You _can_ change this structure but the following _can't_ be changed:
+>
+> * AppScript
+> * IsFocused
+> * AppIcon
 
-* AppScript
-* IsFocused
-* AppIcon
