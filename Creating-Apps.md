@@ -26,15 +26,19 @@ You need to move the App1's appFrame to the Desktop frame or the ForegroundApps 
 With all the preparation done, the next thing we need to address is...
 
 # The app's structure
-All apps within RobloxOS that use the UniversalRoxArch **needs** to follow a similar structure as this...
+All apps within RobloxOS that use the `UniversalRoxArch` **needs** to follow a similar structure as this...
 
 ![image](https://github.com/user-attachments/assets/2c996489-9225-4c7b-a2aa-4debd06bd0b8)
 > App1 file structure
 
 > [!WARNING] 
-> You _can_ change this structure but the following _can't_ be changed:
+> You _can_ change this structure but the following ___can't___ be changed:
 >
 > * AppScript
 > * IsFocused
 > * AppIcon
 
+The App1 template comes with the `Usable Area` [`Frame`](https://create.roblox.com/docs/reference/engine/classes/Frame) instance but it is completely optional.
+
+With that the environment is completely prepared for developing apps. And now we need to worry about...
+# The Scripting
